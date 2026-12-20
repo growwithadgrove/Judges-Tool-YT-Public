@@ -1,0 +1,46 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Generated / large data (re-created by the pipeline)
+output/
+work/
+models/
+tests/fixtures/rv_clips/
+
+# Archives and old manual backups
+*.tgz
+*.tar
+*.tar.gz
+_backup_*/
+
+# Per-run launcher choices
+.brain
+.mode
+.style
+.output
+.mincase
+
+# Secrets must never live here (keys belong in ~/.config/umf/*.env)
+*.env
+cookies.txt
+
+# Windows: tools installed by Setup.bat into this folder
+runtime/
+
+# Per-PC run state (every run writes these; tracking them blocked git pull on the team PCs)
+state/*.json
+state/*.csv
+
+# this PC's own settings (overrides config.json, never blocks git pull)
+config.local.json
+
+# agent worktrees (Claude Code), never part of the repo
+.claude/
+
+# videos dropped on H Labs Studio (copied here)
+input/

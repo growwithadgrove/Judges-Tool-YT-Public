@@ -1,0 +1,52 @@
+{
+  "id": "style_001",
+  "name": "Style 001",
+  "renderer": "tt",
+  "look": "ov",
+  "prompt_master": "prompts/master_v9.md",
+  "prompt_addendum": "prompts/json_addendum.md",
+  "prompt_extra": "prompts/style_001_extra.md",
+  "config": {
+    "channel_name": "Style 001",
+    "intro_seconds_tt": 3.0,
+    "vo_clip_max": 18.0,
+    "vo_clip_target": 17.0,
+    "hook_min": 10.0,
+    "hook_max": 15.0,
+    "ai33_voice": "elevenlabs_z9ihBMCAnrOeGUbPDiwi",
+    "court_line": "{court} · Bexar County, Texas",
+    "base_tags": [
+      "courtroom explained",
+      "real court hearing",
+      "judge stephanie boyd",
+      "187th district court",
+      "bexar county",
+      "court case explained",
+      "courtroom commentary",
+      "sentencing hearing",
+      "jury trial"
+    ],
+    "logo_file": "assets/logo_transparent.png"
+  },
+  "title_rules": "prompts/title_rules.md",
+  "cases": {
+    "lane": "Second chances used up: probation violations, absconding, bond and warrant fights (calm 40-60 audience)",
+    "lead": "hearing",
+    "categories": [
+      "Probation & Bond",
+      "DWI & Traffic",
+      "Drugs",
+      "Theft & Fraud",
+      "Violence & Weapons"
+    ],
+    "hearings": [
+      "Probation violation",
+      "Bond & warrant",
+      "Drug court"
+    ],
+    "min_score": 5,
+    "min_minutes": 6,
+    "max_minutes": 60,
+    "per_cycle": 1
+  }
+}
